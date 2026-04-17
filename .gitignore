@@ -1,0 +1,19 @@
+.sentinel/tmp/
+
+# Experiment artifacts (large files)
+experiments/**/outputs/*.csv
+experiments/**/outputs/*.parquet
+experiments/**/outputs/*.jsonl
+experiments/**/*.pkl
+experiments/**/*.pt
+experiments/**/*.bin
+
+# Nextflow runtime
+work/
+.nextflow/
+.nextflow.log*
+results/
+*.nextflow.log
+
+# macOS
+.DS_Store
